@@ -1,0 +1,30 @@
+# Google
+dns.google
+dns.google.com
+dns64.dns.google
+
+# Cloudflare
+cloudflare-dns.com
+one.one.one.one
+
+# Quad9
+dns.quad9.net
+
+# OpenDNS / Cisco
+doh.opendns.com
+dns.opendns.com
+
+# AdGuard
+dns.adguard.com
+dns-family.adguard.com
+
+# NextDNS
+dns.nextdns.io
+
+# CleanBrowsing
+security-filter-dns.cleanbrowsing.org
+family-filter-dns.cleanbrowsing.org
+adult-filter-dns.cleanbrowsing.org
+
+# Comcast / ISP
+doh.xfinity.com
